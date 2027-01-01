@@ -41,7 +41,7 @@
     "@epreston/tsconfig": "^1.2.3",
     "eslint": "^10.12.0",
     "prettier": "^3.9.9",
-    "rollup": "^4.64.0"
+    "rollup": "^5.2.1"
   },
   "dependencies": {
     "@rollup/pluginutils": "^5.4.0"
